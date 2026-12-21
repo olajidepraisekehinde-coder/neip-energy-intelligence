@@ -1,0 +1,8 @@
+node_modules/
+.env
+
+uploads/datasets/*
+!uploads/datasets/.gitkeep
+
+uploads/boundaries/*
+!uploads/boundaries/nigeria-regions.geojson

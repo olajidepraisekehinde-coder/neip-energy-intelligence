@@ -1,0 +1,25 @@
+#  express: API development.
+#  sequelize: ORM.
+#  pg: PostgreSQL driver.
+#  pg-hstore: PostgreSQL support for Sequelize.
+#  dotenv: Environment configuration.
+#  cors: Frontend/backend communication.
+#  sequelize-cli: Migrations and database management.
+#  nodemon: Automatic server restarting during development.
+
+<!-- # npx sequelize-cli init to create an automatic model, migrartion, config and seeder -->
+1. dotenv loads our environment variables.
+2. Sequelize receives the database credentials.
+3. Sequelize uses the pg driver to communicate with PostgreSQL.
+4. PostgreSQL authenticates the connection.
+5. Our application can now execute database queries.
+
+<!-- I separated states from state_indicators. Because a state is a permanent geographical entity, whereas its electricity access and other indicators can change from one reporting year to another. -->
+
+<!-- A Sequelize model describes the structure and behaviour of a database entity. A migration describes how that structure is created or changed in the actual database. -->
+
+Some Nigerian states may have geographical boundaries represented by multiple separate polygon parts.
+PostGIS allows us to store those geographical shapes in one MULTIPOLYGON column.
+<!-- We'll use SRID 4326, which represents the WGS 84 coordinate reference system. -->
+
+<!-- A seeder populates a database with predefined or initial recor -->
