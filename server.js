@@ -5,7 +5,9 @@ const multer = require("multer");
 const express = require("express");
 const app = express();
 const port = process.env.PORT || 3000;
+const cors = require("cors");
 
+app.use(cors());
 const datasetUploadRoutes = require('./routes/datasetUpload.routes');
 const dashboardRoutes = require('./routes/dashboard.routes')
 
