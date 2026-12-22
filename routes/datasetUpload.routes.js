@@ -8,7 +8,9 @@ const router = express.Router();
 
 const upload = require('../middleware/upload.middleware');
 const datasetUploadController = require('../controller/datasetUpload.controller');
+const DatasetHistoryController = require("../controller/datasetsHistory.controller");
 
 router.post('/upload', upload.single('file'), datasetUploadController.datasetUpload);
+router.get("/history", DatasetHistoryController.getUploadHistory);
 router.get('/:uploadId/errors', datasetUploadController.getUploadErrors);
 module.exports = router;
