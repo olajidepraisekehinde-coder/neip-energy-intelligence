@@ -6,8 +6,9 @@ backend/
 │   ├── config.js
 │   └── database.js
 ├── controller/
-│   ├── dashboard.controller.js
-│   └── datasetUpload.controller.js
+├── dashboard.controller.js
+├── datasetUpload.controller.js
+└── datasetHistory.controller.js
 ├── middleware/
 │   └── upload.middleware.js
 ├── migrations/
@@ -289,6 +290,30 @@ Each feature contains:
 - Grid reliability percentage.
 - Clean cooking access percentage.
 - State boundary geometry.
+
+### 4. Dataset Upload History
+
+**GET** `/datasets/history`
+
+Retrieves the latest 20 dataset upload records, ordered from newest to oldest.
+
+The response includes:
+
+- Upload ID.
+- Original filename.
+- Upload status.
+- Total rows processed.
+- Successful rows.
+- Failed rows.
+- Data source.
+- Collection date.
+- Methodology.
+- Geographic level.
+- Confidence level.
+- Upload date.
+
+This endpoint allows users to review previous dataset uploads and monitor their processing results.
+
 
 ## Dataset Format and Validation
 
