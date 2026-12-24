@@ -7,4 +7,16 @@ uploads/datasets/*
 uploads/boundaries/*
 !uploads/boundaries/nigeria-regions.geojson
 
+# Dependencies
+node_modules/
 
+# Build files
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env.*
